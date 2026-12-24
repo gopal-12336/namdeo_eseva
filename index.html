@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Namdeo E-Seva | Online Digital Services</title>
+  <title>Namdeo E-Seva | ऑनलाइन डिजिटल सेवाएं</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -17,13 +17,14 @@
       <div class="brand">
         <img src="namdeo_eseva_logo.png" alt="Namdeo E-Seva Logo" class="logo" onerror="this.style.display='none'" />
         <div>
-          <h1>Namdeo E-Seva</h1>
-          <span class="subtitle">Trusted Digital & Online Service Center</span>
+          <h1 data-hi="नामदेव ई-सेवा" data-en="Namdeo E-Seva">नामदेव ई-सेवा</h1>
+          <span class="subtitle" data-hi="विश्वसनीय डिजिटल एवं ऑनलाइन सेवा केंद्र" data-en="Trusted Digital & Online Service Center">विश्वसनीय डिजिटल एवं ऑनलाइन सेवा केंद्र</span>
         </div>
       </div>
       <div class="nav-actions">
-        <a href="tel:9993910647" class="btn btn-outline">📞 Call Now</a>
-        <a href="https://wa.me/919993910647?text=Namaste%2C%20mujhe%20E-Seva%20ki%20service%20ke%20baare%20mein%20jankari%20chahiye." target="_blank" class="btn btn-primary">💬 WhatsApp</a>
+        <button id="langToggle" class="btn btn-lang" onclick="toggleLanguage()">English</button>
+        <a href="tel:9993910647" class="btn btn-outline" data-hi="📞 कॉल करें" data-en="📞 Call Now">📞 कॉल करें</a>
+        <a href="https://wa.me/919993910647?text=Namaste%2C%20mujhe%20E-Seva%20ki%20service%20ke%20baare%20mein%20jankari%20chahiye." target="_blank" class="btn btn-primary" data-hi="💬 व्हाट्सएप" data-en="💬 WhatsApp">💬 व्हाट्सएप</a>
       </div>
     </div>
   </header>
@@ -32,27 +33,27 @@
     <!-- Hero Bento Card -->
     <section class="bento-hero">
       <div class="hero-content">
-        <span class="badge">✨ Sabhi Online Kaam Ek Hi Jagah</span>
-        <h2>Fast, Reliable & Paperless<br /><span>E-Seva Solutions</span></h2>
-        <p>Aadhaar, PAN, Driving Licence, RC, Voter Card, Samagra ID, Ration Card aur sabhi prakar ke khoye hue card nikalne ki suvidha. Inke alawa bhi sabhi online kaam kiye jaate hain.</p>
+        <span class="badge" data-hi="✨ सभी ऑनलाइन काम एक ही जगह" data-en="✨ All Online Services at One Place">✨ सभी ऑनलाइन काम एक ही जगह</span>
+        <h2 data-hi="तेज़, भरोसेमंद और<br /><span>डिजिटल ई-सेवा समाधान</span>" data-en="Fast, Reliable &<br /><span>Digital E-Seva Solutions</span>">तेज़, भरोसेमंद और<br /><span>डिजिटल ई-सेवा समाधान</span></h2>
+        <p data-hi="आधार, पैन, ड्राइविंग लाइसेंस, आरसी, वोटर कार्ड, समग्र आईडी, राशन कार्ड और सभी प्रकार के खोए हुए कार्ड निकालने की सुविधा। इनके अलावा भी सभी ऑनलाइन काम किए जाते हैं।" data-en="Aadhaar, PAN, Driving Licence, RC, Voter Card, Samagra ID, Ration Card, and all types of lost card recovery services. Other online works are also done here.">आधार, पैन, ड्राइविंग लाइसेंस, आरसी, वोटर कार्ड, समग्र आईडी, राशन कार्ड और सभी प्रकार के खोए हुए कार्ड निकालने की सुविधा। इनके अलावा भी सभी ऑनलाइन काम किए जाते हैं।</p>
         
         <div class="search-box">
           <span class="search-icon">🔍</span>
-          <input type="text" id="serviceSearch" placeholder="Service search karein (jaise PAN, Samagra, DL, RC, Gas)..." />
+          <input type="text" id="serviceSearch" data-placeholder-hi="सर्विस खोजें (जैसे पैन, समग्र, आधार, डीएल, आरसी)..." data-placeholder-en="Search service (e.g. PAN, Samagra, Aadhaar, DL, RC)..." placeholder="सर्विस खोजें (जैसे पैन, समग्र, आधार, डीएल, आरसी)..." />
         </div>
       </div>
       <div class="hero-stats">
         <div class="stat-pill">
           <strong>9+</strong>
-          <span>Main Categories</span>
+          <span data-hi="मुख्य श्रेणियां" data-en="Main Categories">मुख्य श्रेणियां</span>
         </div>
         <div class="stat-pill">
           <strong>40+</strong>
-          <span>Online Services</span>
+          <span data-hi="ऑनलाइन सेवाएं" data-en="Online Services">ऑनलाइन सेवाएं</span>
         </div>
         <div class="stat-pill highlight">
-          <strong>Fast</strong>
-          <span>WhatsApp Support</span>
+          <strong data-hi="तुरंत" data-en="Fast">तुरंत</strong>
+          <span data-hi="व्हाट्सएप सहायता" data-en="WhatsApp Support">व्हाट्सएप सहायता</span>
         </div>
       </div>
     </section>
@@ -61,178 +62,178 @@
     <section class="bento-grid" id="servicesGrid">
       
       <!-- 1. Aadhaar Card -->
-      <article class="bento-card" data-keywords="aadhaar adhar card pati ka naam pata update patni khoya hua pdf">
+      <article class="bento-card card-aadhaar" data-keywords="aadhaar adhar आधार card pati ka naam pata update patni khoya hua pdf">
         <div class="card-header">
-          <div class="icon-box blue">🪪</div>
-          <h3>1. Aadhaar Card</h3>
+          <div class="icon-box">🪪</div>
+          <h3 data-hi="1. आधार कार्ड" data-en="1. Aadhaar Card">1. आधार कार्ड</h3>
         </div>
         <ul class="service-list">
-          <li>Pati ka naam / pata update (Patni ke Aadhaar par)</li>
-          <li>Khoya hua Aadhaar Card nikalna</li>
-          <li>Aadhaar PDF nikalna</li>
+          <li data-hi="पति का नाम / पता अपडेट (पत्नी के आधार पर)" data-en="Husband's Name / Address Update (Wife's Aadhaar)">पति का नाम / पता अपडेट (पत्नी के आधार पर)</li>
+          <li data-hi="खोया हुआ आधार कार्ड निकालना" data-en="Lost Aadhaar Card Recovery">खोया हुआ आधार कार्ड निकालना</li>
+          <li data-hi="आधार PDF निकालना" data-en="Aadhaar PDF Download">आधार PDF निकालना</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('Aadhaar Card Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('Aadhaar Card Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 2. PAN Card (Wide Card) -->
-      <article class="bento-card span-2" data-keywords="pan card new apply naam janm tithi dob gender pita photo mobile link aadhaar find detail pdf">
+      <article class="bento-card span-2 card-pan" data-keywords="pan पैन card new apply naam janm tithi dob gender pita photo mobile link aadhaar find detail pdf">
         <div class="card-header">
-          <div class="icon-box indigo">💳</div>
-          <h3>2. PAN Card Services</h3>
+          <div class="icon-box">💳</div>
+          <h3 data-hi="2. पैन कार्ड सेवाएं" data-en="2. PAN Card Services">2. पैन कार्ड सेवाएं</h3>
         </div>
         <ul class="service-list two-col">
-          <li>New PAN Card Apply</li>
-          <li>PAN Card me Naam Update</li>
-          <li>Janm Tithi (DOB) Update</li>
-          <li>Gender Update</li>
-          <li>Pita ka Naam Update</li>
-          <li>Photo Update</li>
-          <li>Mobile Number Update</li>
-          <li>Aadhaar se PAN Link</li>
-          <li>Aadhaar Number se PAN Number Find</li>
-          <li>PAN Number se PAN Detail</li>
-          <li>PAN PDF Download</li>
+          <li data-hi="नया पैन कार्ड आवेदन" data-en="New PAN Card Apply">नया पैन कार्ड आवेदन</li>
+          <li data-hi="पैन कार्ड में नाम अपडेट" data-en="Name Update in PAN Card">पैन कार्ड में नाम अपडेट</li>
+          <li data-hi="जन्म तिथि (DOB) अपडेट" data-en="Date of Birth (DOB) Update">जन्म तिथि (DOB) अपडेट</li>
+          <li data-hi="जेंडर अपडेट" data-en="Gender Update">जेंडर अपडेट</li>
+          <li data-hi="पिता का नाम अपडेट" data-en="Father's Name Update">पिता का नाम अपडेट</li>
+          <li data-hi="फोटो अपडेट" data-en="Photo Update">फोटो अपडेट</li>
+          <li data-hi="मोबाइल नंबर अपडेट" data-en="Mobile Number Update">मोबाइल नंबर अपडेट</li>
+          <li data-hi="आधार से पैन लिंक" data-en="Link Aadhaar with PAN">आधार से पैन लिंक</li>
+          <li data-hi="आधार नंबर से पैन नंबर खोजें" data-en="Find PAN Number via Aadhaar">आधार नंबर से पैन नंबर खोजें</li>
+          <li data-hi="पैन नंबर से पैन डिटेल" data-en="PAN Details via PAN Number">पैन नंबर से पैन डिटेल</li>
+          <li data-hi="पैन PDF डाउनलोड" data-en="PAN PDF Download">पैन PDF डाउनलोड</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('PAN Card Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('PAN Card Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 3. Driving Licence -->
-      <article class="bento-card" data-keywords="driving licence dl learning mobile update khoya hua pdf find aadhaar">
+      <article class="bento-card card-dl" data-keywords="driving licence dl ड्राइविंग लाइसेंस learning mobile update khoya hua pdf find aadhaar">
         <div class="card-header">
-          <div class="icon-box emerald">🚗</div>
-          <h3>3. Driving Licence (DL)</h3>
+          <div class="icon-box">🚗</div>
+          <h3 data-hi="3. ड्राइविंग लाइसेंस (DL)" data-en="3. Driving Licence (DL)">3. ड्राइविंग लाइसेंस (DL)</h3>
         </div>
         <ul class="service-list">
-          <li>New DL / Learning Licence</li>
-          <li>DL me Mobile Number Update</li>
-          <li>Khoya hua DL nikalna</li>
-          <li>DL PDF nikalna</li>
-          <li>Aadhaar Number se DL Number Find</li>
+          <li data-hi="नया DL / लर्निंग लाइसेंस" data-en="New DL / Learning Licence">नया DL / लर्निंग लाइसेंस</li>
+          <li data-hi="DL में मोबाइल नंबर अपडेट" data-en="Mobile Number Update in DL">DL में मोबाइल नंबर अपडेट</li>
+          <li data-hi="खोया हुआ DL निकालना" data-en="Lost DL Recovery">खोया हुआ DL निकालना</li>
+          <li data-hi="DL PDF निकालना" data-en="DL PDF Download">DL PDF निकालना</li>
+          <li data-hi="आधार नंबर से DL नंबर खोजें" data-en="Find DL Number via Aadhaar">आधार नंबर से DL नंबर खोजें</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('Driving Licence Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('Driving Licence Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 4. RC / Gaadi -->
-      <article class="bento-card" data-keywords="rc gaadi vehicle original pdf mobile link update puc pradushan card">
+      <article class="bento-card card-rc" data-keywords="rc gaadi गाड़ी vehicle original pdf mobile link update puc pradushan प्रदूषण card">
         <div class="card-header">
-          <div class="icon-box amber">🏍️</div>
-          <h3>4. RC / Gaadi</h3>
+          <div class="icon-box">🏍️</div>
+          <h3 data-hi="4. आरसी / गाड़ी" data-en="4. RC / Vehicle">4. आरसी / गाड़ी</h3>
         </div>
         <ul class="service-list">
-          <li>Original RC PDF</li>
-          <li>Gaadi Number se RC PDF</li>
-          <li>RC me Mobile Number Link / Update</li>
-          <li>PUC / Pradushan Card banana</li>
+          <li data-hi="ओरिजिनल RC PDF" data-en="Original RC PDF">ओरिजिनल RC PDF</li>
+          <li data-hi="गाड़ी नंबर से RC PDF" data-en="RC PDF via Vehicle Number">गाड़ी नंबर से RC PDF</li>
+          <li data-hi="RC में मोबाइल नंबर लिंक / अपडेट" data-en="Link / Update Mobile in RC">RC में मोबाइल नंबर लिंक / अपडेट</li>
+          <li data-hi="PUC / प्रदूषण कार्ड बनाना" data-en="PUC / Pollution Card">PUC / प्रदूषण कार्ड बनाना</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('RC / Gaadi Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('RC / Gaadi Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 5. Voter Card -->
-      <article class="bento-card" data-keywords="voter card epic pdf digital aadhaar find mobile link purane">
+      <article class="bento-card card-voter" data-keywords="voter वोटर card epic pdf digital aadhaar find mobile link purane">
         <div class="card-header">
-          <div class="icon-box sky">🗳️</div>
-          <h3>5. Voter Card</h3>
+          <div class="icon-box">🗳️</div>
+          <h3 data-hi="5. वोटर कार्ड" data-en="5. Voter Card">5. वोटर कार्ड</h3>
         </div>
         <ul class="service-list">
-          <li>Voter PDF / Digital Voter PDF</li>
-          <li>EPIC Number se Voter PDF</li>
-          <li>Aadhaar Number se Voter Card Number Find</li>
-          <li>Voter Card me Number Link</li>
-          <li>Purane Voter se Digital PDF</li>
+          <li data-hi="वोटर PDF / डिजिटल वोटर PDF" data-en="Voter PDF / Digital Voter PDF">वोटर PDF / डिजिटल वोटर PDF</li>
+          <li data-hi="EPIC नंबर से वोटर PDF" data-en="Voter PDF via EPIC Number">EPIC नंबर से वोटर PDF</li>
+          <li data-hi="आधार नंबर से वोटर कार्ड नंबर खोजें" data-en="Find Voter Number via Aadhaar">आधार नंबर से वोटर कार्ड नंबर खोजें</li>
+          <li data-hi="वोटर कार्ड में नंबर लिंक" data-en="Link Mobile in Voter Card">वोटर कार्ड में नंबर लिंक</li>
+          <li data-hi="पुराने वोटर से डिजिटल PDF" data-en="Old Voter to Digital PDF">पुराने वोटर से डिजिटल PDF</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('Voter Card Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('Voter Card Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 6. Samagra Parivar ID (Wide Card) -->
-      <article class="bento-card span-2" data-keywords="samagra parivar id kyc naya sadasya add member family deleted recovery vivah panjiyan marriage unmarried pita mata address mahila transfer mayke sasural d-link 18+">
+      <article class="bento-card span-2 card-samagra" data-keywords="samagra समग्र parivar परिवार id kyc naya sadasya add member family deleted recovery vivah panjiyan marriage unmarried pita mata address mahila transfer mayke sasural d-link 18+">
         <div class="card-header">
-          <div class="icon-box rose">👨‍👩‍👧‍👦</div>
-          <h3>6. Samagra Parivar ID</h3>
+          <div class="icon-box">👨‍👩‍👧‍👦</div>
+          <h3 data-hi="6. समग्र परिवार आईडी" data-en="6. Samagra Family ID">6. समग्र परिवार आईडी</h3>
         </div>
         <ul class="service-list two-col">
-          <li>Samagra e-KYC</li>
-          <li>Naya Sadasya Jodna / Add Member</li>
-          <li>Naya Parivar Banana / New Family</li>
-          <li>Deleted ID Recovery / ID Recovery</li>
-          <li>Vivah Panjiyan / Marriage Registration</li>
-          <li>Unmarried karke Vivah Panjiyan</li>
-          <li>Pita / Mata ka Naam Update</li>
-          <li>Address Update</li>
-          <li>Mahila Sadasya Transfer (Mayke ↔ Sasural, 18+ Only)</li>
-          <li>Member Transfer / D-Link (Only 18+ Female)</li>
+          <li data-hi="समग्र e-KYC" data-en="Samagra e-KYC">समग्र e-KYC</li>
+          <li data-hi="नया सदस्य जोड़ना / Add Member" data-en="Add New Member">नया सदस्य जोड़ना / Add Member</li>
+          <li data-hi="नया परिवार बनाना / New Family" data-en="Create New Family ID">नया परिवार बनाना / New Family</li>
+          <li data-hi="डिलीट आईडी रिकवरी" data-en="Deleted ID Recovery">डिलीट आईडी रिकवरी</li>
+          <li data-hi="विवाह पंजीयन / Marriage Registration" data-en="Marriage Registration">विवाह पंजीयन / Marriage Registration</li>
+          <li data-hi="अविवाहित करके विवाह पंजीयन" data-en="Marriage Reg. via Unmarried Status">अविवाहित करके विवाह पंजीयन</li>
+          <li data-hi="पिता / माता का नाम अपडेट" data-en="Father / Mother Name Update">पिता / माता का नाम अपडेट</li>
+          <li data-hi="पता (Address) अपडेट" data-en="Address Update">पता (Address) अपडेट</li>
+          <li data-hi="महिला सदस्य ट्रांसफर (मायके ↔ ससुराल, 18+ केवल)" data-en="Female Transfer (Maika ↔ Sasural, 18+ Only)">महिला सदस्य ट्रांसफर (मायके ↔ ससुराल, 18+ केवल)</li>
+          <li data-hi="मेंबर ट्रांसफर / D-Link (केवल 18+ महिला)" data-en="Member Transfer / D-Link (18+ Female Only)">मेंबर ट्रांसफर / D-Link (केवल 18+ महिला)</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('Samagra Parivar ID Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('Samagra Parivar ID Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 7. Ration Card -->
-      <article class="bento-card" data-keywords="ration card parchi pdf aadhaar se">
+      <article class="bento-card card-ration" data-keywords="ration राशन card parchi pdf aadhaar se">
         <div class="card-header">
-          <div class="icon-box teal">🌾</div>
-          <h3>7. Ration Card</h3>
+          <div class="icon-box">🌾</div>
+          <h3 data-hi="7. राशन कार्ड" data-en="7. Ration Card">7. राशन कार्ड</h3>
         </div>
         <ul class="service-list">
-          <li>Ration Parchi PDF</li>
-          <li>Aadhaar se Ration Card PDF</li>
+          <li data-hi="राशन पर्ची PDF" data-en="Ration Slip (Parchi) PDF">राशन पर्ची PDF</li>
+          <li data-hi="आधार से राशन कार्ड PDF" data-en="Ration Card PDF via Aadhaar">आधार से राशन कार्ड PDF</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('Ration Card Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('Ration Card Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 8. Gas Subsidy -->
-      <article class="bento-card" data-keywords="gas subsidy check kyc problem solution lpg">
+      <article class="bento-card card-gas" data-keywords="gas गैस subsidy सब्सिडी check kyc problem solution lpg">
         <div class="card-header">
-          <div class="icon-box orange">🔥</div>
-          <h3>8. Gas Subsidy</h3>
+          <div class="icon-box">🔥</div>
+          <h3 data-hi="8. गैस सब्सिडी" data-en="8. Gas Subsidy">8. गैस सब्सिडी</h3>
         </div>
         <ul class="service-list">
-          <li>Gas Subsidy Check</li>
-          <li>Gas KYC Update</li>
-          <li>Subsidy Problem Solution</li>
+          <li data-hi="गैस सब्सिडी चेक" data-en="Gas Subsidy Check">गैस सब्सिडी चेक</li>
+          <li data-hi="गैस KYC अपडेट" data-en="Gas KYC Update">गैस KYC अपडेट</li>
+          <li data-hi="सब्सिडी समस्या समाधान" data-en="Subsidy Problem Solution">सब्सिडी समस्या समाधान</li>
         </ul>
-        <button class="card-btn" onclick="openWhatsApp('Gas Subsidy Service')">Inquire on WhatsApp →</button>
+        <button class="card-btn" onclick="openWhatsApp('Gas Subsidy Service')" data-hi="व्हाट्सएप पर पूछें →" data-en="Inquire on WhatsApp →">व्हाट्सएप पर पूछें →</button>
       </article>
 
       <!-- 9. Gum / Khoye Hue Card Nikalna (Wide Accent Card) -->
-      <article class="bento-card span-2 accent-card" data-keywords="gum khoye hue card nikalna dl rc aadhaar e-shram pan voter ayushman sambal">
+      <article class="bento-card span-2 accent-card" data-keywords="gum khoye hue गुम खोए card nikalna dl rc aadhaar e-shram pan voter ayushman sambal">
         <div class="card-header">
           <div class="icon-box white">🔎</div>
-          <h3>9. Gum / Khoye Hue Card Nikalna</h3>
+          <h3 data-hi="9. गुम / खोए हुए कार्ड निकालना" data-en="9. Lost Card Recovery Services">9. गुम / खोए हुए कार्ड निकालना</h3>
         </div>
-        <p class="card-sub">Koi bhi card kho gaya ho, turant digital PDF / print nikalwayein:</p>
+        <p class="card-sub" data-hi="कोई भी कार्ड खो गया हो, तुरंत डिजिटल PDF / प्रिंट निकलवाएं:" data-en="Lost any card? Get instant digital PDF / print recovery:">कोई भी कार्ड खो गया हो, तुरंत डिजिटल PDF / प्रिंट निकलवाएं:</p>
         <div class="chip-group">
-          <span class="chip">Driving Licence</span>
-          <span class="chip">RC</span>
-          <span class="chip">Aadhaar</span>
-          <span class="chip">E-Shram Card</span>
-          <span class="chip">PAN Card</span>
-          <span class="chip">Voter Card</span>
-          <span class="chip">Ayushman Card</span>
-          <span class="chip">Sambal Card</span>
+          <span class="chip" data-hi="ड्राइविंग लाइसेंस" data-en="Driving Licence">ड्राइविंग लाइसेंस</span>
+          <span class="chip" data-hi="आरसी (RC)" data-en="RC">आरसी (RC)</span>
+          <span class="chip" data-hi="आधार कार्ड" data-en="Aadhaar">आधार कार्ड</span>
+          <span class="chip" data-hi="ई-श्रम कार्ड" data-en="E-Shram Card">ई-श्रम कार्ड</span>
+          <span class="chip" data-hi="पैन कार्ड" data-en="PAN Card">पैन कार्ड</span>
+          <span class="chip" data-hi="वोटर कार्ड" data-en="Voter Card">वोटर कार्ड</span>
+          <span class="chip" data-hi="आयुष्मान कार्ड" data-en="Ayushman Card">आयुष्मान कार्ड</span>
+          <span class="chip" data-hi="संबल कार्ड" data-en="Sambal Card">संबल कार्ड</span>
         </div>
-        <button class="card-btn light" onclick="openWhatsApp('Khoya Hua Card Nikalna')">Abhi Nikalwayein →</button>
+        <button class="card-btn light" onclick="openWhatsApp('Khoya Hua Card Nikalna')" data-hi="अभी निकलवाएं →" data-en="Recover Now →">अभी निकलवाएं →</button>
       </article>
 
       <!-- Other Services + Direct Inquiry Form -->
       <article class="bento-card span-3 contact-bento">
         <div class="contact-info">
-          <span class="badge small">➕ Anya Sabhi Online Kaam</span>
-          <h3>Iske alawa bhi sabhi online kaam kiye jaate hain</h3>
-          <p>Agar aapki service upar list mein nahi hai, toh seedha WhatsApp par message ya call karke poochh sakte hain.</p>
+          <span class="badge small" data-hi="➕ अन्य सभी ऑनलाइन काम" data-en="➕ All Other Online Services">➕ अन्य सभी ऑनलाइन काम</span>
+          <h3 data-hi="इसके अलावा भी सभी ऑनलाइन काम किए जाते हैं" data-en="We also handle all other online services">इसके अलावा भी सभी ऑनलाइन काम किए जाते हैं</h3>
+          <p data-hi="अगर आपकी सर्विस ऊपर लिस्ट में नहीं है, तो सीधा व्हाट्सएप पर मैसेज या कॉल करके पूछ सकते हैं।" data-en="If your required service is not listed above, feel free to call or message us directly on WhatsApp.">अगर आपकी सर्विस ऊपर लिस्ट में नहीं है, तो सीधा व्हाट्सएप पर मैसेज या कॉल करके पूछ सकते हैं।</p>
           <a href="tel:9993910647" class="big-phone">📞 99939 10647</a>
         </div>
         <form id="inquiryForm" class="inquiry-form">
-          <input type="text" id="custName" placeholder="Aapka Naam" required />
-          <input type="text" id="custService" placeholder="Kaunsa kaam karwana hai?" required />
-          <button type="submit" class="btn btn-primary full-width">WhatsApp par Message Bhejein →</button>
+          <input type="text" id="custName" data-placeholder-hi="आपका नाम" data-placeholder-en="Your Name" placeholder="आपका नाम" required />
+          <input type="text" id="custService" data-placeholder-hi="कौनसा काम करवाना है?" data-placeholder-en="Which service do you need?" placeholder="कौनसा काम करवाना है?" required />
+          <button type="submit" class="btn btn-primary full-width" data-hi="व्हाट्सएप पर मैसेज भेजें →" data-en="Send Message on WhatsApp →">व्हाट्सएप पर मैसेज भेजें →</button>
         </form>
       </article>
 
     </section>
 
-    <p id="noResults" class="no-results" style="display: none;">Is naam se koi service nahi mili. Kripaya WhatsApp par direct poochhein.</p>
+    <p id="noResults" class="no-results" style="display: none;" data-hi="इस नाम से कोई सर्विस नहीं मिली। कृपया व्हाट्सएप पर सीधा पूछें।" data-en="No service found with this name. Please inquire directly on WhatsApp.">इस नाम से कोई सर्विस नहीं मिली। कृपया व्हाट्सएप पर सीधा पूछें।</p>
   </main>
 
   <footer class="footer">
-    <p>© 2026 <strong>Namdeo E-Seva</strong> • Contact: <a href="tel:9993910647">9993910647</a></p>
+    <p>© 2026 <strong data-hi="नामदेव ई-सेवा" data-en="Namdeo E-Seva">नामदेव ई-सेवा</strong> • <span data-hi="संपर्क:" data-en="Contact:">संपर्क:</span> <a href="tel:9993910647">9993910647</a></p>
     <p class="credit">Powered by <strong>GMD Technologies</strong></p>
   </footer>
 

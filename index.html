@@ -1,1 +1,241 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namdeo E-Seva | Online Digital Services</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
 
+  <!-- Top Minimal Header -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand">
+        <img src="namdeo_eseva_logo.png" alt="Namdeo E-Seva Logo" class="logo" onerror="this.style.display='none'" />
+        <div>
+          <h1>Namdeo E-Seva</h1>
+          <span class="subtitle">Trusted Digital & Online Service Center</span>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:9993910647" class="btn btn-outline">📞 Call Now</a>
+        <a href="https://wa.me/919993910647?text=Namaste%2C%20mujhe%20E-Seva%20ki%20service%20ke%20baare%20mein%20jankari%20chahiye." target="_blank" class="btn btn-primary">💬 WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Bento Card -->
+    <section class="bento-hero">
+      <div class="hero-content">
+        <span class="badge">✨ Sabhi Online Kaam Ek Hi Jagah</span>
+        <h2>Fast, Reliable & Paperless<br /><span>E-Seva Solutions</span></h2>
+        <p>Aadhaar, PAN, Driving Licence, RC, Voter Card, Samagra ID, Ration Card aur sabhi prakar ke khoye hue card nikalne ki suvidha. Inke alawa bhi sabhi online kaam kiye jaate hain.</p>
+        
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="serviceSearch" placeholder="Service search karein (jaise PAN, Samagra, DL, RC, Gas)..." />
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <strong>9+</strong>
+          <span>Main Categories</span>
+        </div>
+        <div class="stat-pill">
+          <strong>40+</strong>
+          <span>Online Services</span>
+        </div>
+        <div class="stat-pill highlight">
+          <strong>Fast</strong>
+          <span>WhatsApp Support</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Bento Grid Services -->
+    <section class="bento-grid" id="servicesGrid">
+      
+      <!-- 1. Aadhaar Card -->
+      <article class="bento-card" data-keywords="aadhaar adhar card pati ka naam pata update patni khoya hua pdf">
+        <div class="card-header">
+          <div class="icon-box blue">🪪</div>
+          <h3>1. Aadhaar Card</h3>
+        </div>
+        <ul class="service-list">
+          <li>Pati ka naam / pata update (Patni ke Aadhaar par)</li>
+          <li>Khoya hua Aadhaar Card nikalna</li>
+          <li>Aadhaar PDF nikalna</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('Aadhaar Card Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 2. PAN Card (Wide Card) -->
+      <article class="bento-card span-2" data-keywords="pan card new apply naam janm tithi dob gender pita photo mobile link aadhaar find detail pdf">
+        <div class="card-header">
+          <div class="icon-box indigo">💳</div>
+          <h3>2. PAN Card Services</h3>
+        </div>
+        <ul class="service-list two-col">
+          <li>New PAN Card Apply</li>
+          <li>PAN Card me Naam Update</li>
+          <li>Janm Tithi (DOB) Update</li>
+          <li>Gender Update</li>
+          <li>Pita ka Naam Update</li>
+          <li>Photo Update</li>
+          <li>Mobile Number Update</li>
+          <li>Aadhaar se PAN Link</li>
+          <li>Aadhaar Number se PAN Number Find</li>
+          <li>PAN Number se PAN Detail</li>
+          <li>PAN PDF Download</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('PAN Card Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 3. Driving Licence -->
+      <article class="bento-card" data-keywords="driving licence dl learning mobile update khoya hua pdf find aadhaar">
+        <div class="card-header">
+          <div class="icon-box emerald">🚗</div>
+          <h3>3. Driving Licence (DL)</h3>
+        </div>
+        <ul class="service-list">
+          <li>New DL / Learning Licence</li>
+          <li>DL me Mobile Number Update</li>
+          <li>Khoya hua DL nikalna</li>
+          <li>DL PDF nikalna</li>
+          <li>Aadhaar Number se DL Number Find</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('Driving Licence Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 4. RC / Gaadi -->
+      <article class="bento-card" data-keywords="rc gaadi vehicle original pdf mobile link update puc pradushan card">
+        <div class="card-header">
+          <div class="icon-box amber">🏍️</div>
+          <h3>4. RC / Gaadi</h3>
+        </div>
+        <ul class="service-list">
+          <li>Original RC PDF</li>
+          <li>Gaadi Number se RC PDF</li>
+          <li>RC me Mobile Number Link / Update</li>
+          <li>PUC / Pradushan Card banana</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('RC / Gaadi Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 5. Voter Card -->
+      <article class="bento-card" data-keywords="voter card epic pdf digital aadhaar find mobile link purane">
+        <div class="card-header">
+          <div class="icon-box sky">🗳️</div>
+          <h3>5. Voter Card</h3>
+        </div>
+        <ul class="service-list">
+          <li>Voter PDF / Digital Voter PDF</li>
+          <li>EPIC Number se Voter PDF</li>
+          <li>Aadhaar Number se Voter Card Number Find</li>
+          <li>Voter Card me Number Link</li>
+          <li>Purane Voter se Digital PDF</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('Voter Card Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 6. Samagra Parivar ID (Wide Card) -->
+      <article class="bento-card span-2" data-keywords="samagra parivar id kyc naya sadasya add member family deleted recovery vivah panjiyan marriage unmarried pita mata address mahila transfer mayke sasural d-link 18+">
+        <div class="card-header">
+          <div class="icon-box rose">👨‍👩‍👧‍👦</div>
+          <h3>6. Samagra Parivar ID</h3>
+        </div>
+        <ul class="service-list two-col">
+          <li>Samagra e-KYC</li>
+          <li>Naya Sadasya Jodna / Add Member</li>
+          <li>Naya Parivar Banana / New Family</li>
+          <li>Deleted ID Recovery / ID Recovery</li>
+          <li>Vivah Panjiyan / Marriage Registration</li>
+          <li>Unmarried karke Vivah Panjiyan</li>
+          <li>Pita / Mata ka Naam Update</li>
+          <li>Address Update</li>
+          <li>Mahila Sadasya Transfer (Mayke ↔ Sasural, 18+ Only)</li>
+          <li>Member Transfer / D-Link (Only 18+ Female)</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('Samagra Parivar ID Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 7. Ration Card -->
+      <article class="bento-card" data-keywords="ration card parchi pdf aadhaar se">
+        <div class="card-header">
+          <div class="icon-box teal">🌾</div>
+          <h3>7. Ration Card</h3>
+        </div>
+        <ul class="service-list">
+          <li>Ration Parchi PDF</li>
+          <li>Aadhaar se Ration Card PDF</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('Ration Card Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 8. Gas Subsidy -->
+      <article class="bento-card" data-keywords="gas subsidy check kyc problem solution lpg">
+        <div class="card-header">
+          <div class="icon-box orange">🔥</div>
+          <h3>8. Gas Subsidy</h3>
+        </div>
+        <ul class="service-list">
+          <li>Gas Subsidy Check</li>
+          <li>Gas KYC Update</li>
+          <li>Subsidy Problem Solution</li>
+        </ul>
+        <button class="card-btn" onclick="openWhatsApp('Gas Subsidy Service')">Inquire on WhatsApp →</button>
+      </article>
+
+      <!-- 9. Gum / Khoye Hue Card Nikalna (Wide Accent Card) -->
+      <article class="bento-card span-2 accent-card" data-keywords="gum khoye hue card nikalna dl rc aadhaar e-shram pan voter ayushman sambal">
+        <div class="card-header">
+          <div class="icon-box white">🔎</div>
+          <h3>9. Gum / Khoye Hue Card Nikalna</h3>
+        </div>
+        <p class="card-sub">Koi bhi card kho gaya ho, turant digital PDF / print nikalwayein:</p>
+        <div class="chip-group">
+          <span class="chip">Driving Licence</span>
+          <span class="chip">RC</span>
+          <span class="chip">Aadhaar</span>
+          <span class="chip">E-Shram Card</span>
+          <span class="chip">PAN Card</span>
+          <span class="chip">Voter Card</span>
+          <span class="chip">Ayushman Card</span>
+          <span class="chip">Sambal Card</span>
+        </div>
+        <button class="card-btn light" onclick="openWhatsApp('Khoya Hua Card Nikalna')">Abhi Nikalwayein →</button>
+      </article>
+
+      <!-- Other Services + Direct Inquiry Form -->
+      <article class="bento-card span-3 contact-bento">
+        <div class="contact-info">
+          <span class="badge small">➕ Anya Sabhi Online Kaam</span>
+          <h3>Iske alawa bhi sabhi online kaam kiye jaate hain</h3>
+          <p>Agar aapki service upar list mein nahi hai, toh seedha WhatsApp par message ya call karke poochh sakte hain.</p>
+          <a href="tel:9993910647" class="big-phone">📞 99939 10647</a>
+        </div>
+        <form id="inquiryForm" class="inquiry-form">
+          <input type="text" id="custName" placeholder="Aapka Naam" required />
+          <input type="text" id="custService" placeholder="Kaunsa kaam karwana hai?" required />
+          <button type="submit" class="btn btn-primary full-width">WhatsApp par Message Bhejein →</button>
+        </form>
+      </article>
+
+    </section>
+
+    <p id="noResults" class="no-results" style="display: none;">Is naam se koi service nahi mili. Kripaya WhatsApp par direct poochhein.</p>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 <strong>Namdeo E-Seva</strong> • Contact: <a href="tel:9993910647">9993910647</a></p>
+    <p class="credit">Powered by <strong>GMD Technologies</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

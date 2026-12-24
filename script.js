@@ -9,12 +9,10 @@ function toggleLanguage() {
   const btn = document.getElementById("langToggle");
   btn.textContent = currentLang === "hi" ? "English" : "हिंदी";
 
-  // Update all text elements
   document.querySelectorAll("[data-hi][data-en]").forEach((el) => {
     el.innerHTML = el.getAttribute(`data-${currentLang}`);
   });
 
-  // Update placeholders
   document.querySelectorAll("[data-placeholder-hi][data-placeholder-en]").forEach((input) => {
     input.placeholder = input.getAttribute(`data-placeholder-${currentLang}`);
   });
@@ -24,7 +22,7 @@ function toggleLanguage() {
 function openWhatsApp(serviceName) {
   const message =
     currentLang === "hi"
-      ? `नमस्ते नामदेव ई-सेवा, मुझे "${serviceName}" के बारे में जानकारी / काम करवाना है।`
+      ? `नमस्ते Namdeo E-Seva, मुझे "${serviceName}" के बारे में जानकारी / काम करवाना है।`
       : `Hello Namdeo E-Seva, I need information / assistance with "${serviceName}".`;
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   window.open(url, "_blank");
@@ -63,7 +61,7 @@ inquiryForm.addEventListener("submit", (e) => {
 
   const message =
     currentLang === "hi"
-      ? `नमस्ते नामदेव ई-सेवा,\nमेरा नाम: ${name}\nकाम / सर्विस: ${service}\nकृपया जानकारी दें।`
+      ? `नमस्ते Namdeo E-Seva,\nमेरा नाम: ${name}\nकाम / सर्विस: ${service}\nकृपया जानकारी दें।`
       : `Hello Namdeo E-Seva,\nName: ${name}\nService Needed: ${service}\nPlease share details.`;
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   window.open(url, "_blank");

@@ -1,8 +1,31 @@
 const WHATSAPP_NUMBER = "919993910647";
+let currentLang = "hi"; // Default Hindi
+
+// One-click Hindi <-> English Switch
+function toggleLanguage() {
+  currentLang = currentLang === "hi" ? "en" : "hi";
+  document.documentElement.lang = currentLang;
+
+  const btn = document.getElementById("langToggle");
+  btn.textContent = currentLang === "hi" ? "English" : "हिंदी";
+
+  // Update all text elements
+  document.querySelectorAll("[data-hi][data-en]").forEach((el) => {
+    el.innerHTML = el.getAttribute(`data-${currentLang}`);
+  });
+
+  // Update placeholders
+  document.querySelectorAll("[data-placeholder-hi][data-placeholder-en]").forEach((input) => {
+    input.placeholder = input.getAttribute(`data-placeholder-${currentLang}`);
+  });
+}
 
 // Direct WhatsApp button from any Bento Card
 function openWhatsApp(serviceName) {
-  const message = `Namaste Namdeo E-Seva, mujhe "${serviceName}" ke baare mein jankari / kaam karwana hai.`;
+  const message =
+    currentLang === "hi"
+      ? `नमस्ते नामदेव ई-सेवा, मुझे "${serviceName}" के बारे में जानकारी / काम करवाना है।`
+      : `Hello Namdeo E-Seva, I need information / assistance with "${serviceName}".`;
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   window.open(url, "_blank");
 }
@@ -38,7 +61,10 @@ inquiryForm.addEventListener("submit", (e) => {
   const name = document.getElementById("custName").value.trim();
   const service = document.getElementById("custService").value.trim();
 
-  const message = `Namaste Namdeo E-Seva,\nMera naam: ${name}\nKaam / Service: ${service}\nKripaya jankari dein.`;
+  const message =
+    currentLang === "hi"
+      ? `नमस्ते नामदेव ई-सेवा,\nमेरा नाम: ${name}\nकाम / सर्विस: ${service}\nकृपया जानकारी दें।`
+      : `Hello Namdeo E-Seva,\nName: ${name}\nService Needed: ${service}\nPlease share details.`;
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   window.open(url, "_blank");
 });
